@@ -150,6 +150,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/raghav-0808/leetcode/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/raghav-0808/leetcode/tree/master/0070-climbing-stairs) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/raghav-0808/leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Enumeration
 |  |
@@ -196,4 +197,20 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/raghav-0808/leetcode/tree/master/0014-longest-common-prefix) |
+## Tree
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
