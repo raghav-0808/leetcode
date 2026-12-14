@@ -206,11 +206,13 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/raghav-0808/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/raghav-0808/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/raghav-0808/leetcode/tree/master/0199-binary-tree-right-side-view) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/raghav-0808/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/raghav-0808/leetcode/tree/master/0199-binary-tree-right-side-view) |
 ## Binary Tree
 |  |
 | ------- |
@@ -219,6 +221,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/raghav-0808/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/raghav-0808/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/raghav-0808/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/raghav-0808/leetcode/tree/master/0199-binary-tree-right-side-view) |
 ## DP on Trees
 |  |
 | ------- |
@@ -230,4 +233,5 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/raghav-0808/leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/raghav-0808/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/raghav-0808/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0199-binary-tree-right-side-view](https://github.com/raghav-0808/leetcode/tree/master/0199-binary-tree-right-side-view) |
 <!---LeetCode Topics End-->
